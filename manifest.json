@@ -1,0 +1,27 @@
+{
+  "name": "ニジュウチェック｜入力ミスの二重チェック",
+  "short_name": "ニジュウチェック",
+  "description": "同じ表を2回入力したもの（または紙から入れたものと、Excelにあるもの）を貼りつけるだけで、マスごとにくらべます。ちがいの種類を自動判定：数字の入れかわり（68と86）、1文字ちがい（68と69）、空欄、まったくちがう。さらに「何行目から",
+  "id": "/nijuu-check/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#a16207",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
